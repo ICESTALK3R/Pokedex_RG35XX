@@ -2,7 +2,7 @@
 Pokédex for RG35XX Og
 
 This APP Will be work in the RG35XX OG, with the Garlic Os.
-To install this APP, you will download, and put the archives in the APPS folder of your Anbernic.
+To install this APP, you will download, and put the archives "Pokedex" and "Pokedex.sh" in the APPS folder of your Anbernic.
 Later this, is just open the APP and use.
 
 In the first opening the APP will be configure the buttons, you just have to press the button that
